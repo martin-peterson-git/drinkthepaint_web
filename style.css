@@ -26,7 +26,8 @@ a:hover {
 
 header {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
   justify-content: space-between;
   align-items: center;
   padding-left: 12px;
@@ -36,19 +37,38 @@ header {
   text-decoration: none;
 }
 
-nav ul {
-  display: flex;
-  gap: 30px;
-  padding: 0;
-  padding-top: 12px;
-  flex-wrap: wrap;
-  text-decoration: none;
+.menu-button {
+  padding: 7px 10px;
+  font-size: 1rem;
+  color: #6c464f;
+  background-color: #fef5ec;
+  border: 7px;
+  border-radius: 10px;
+}
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+.open {
+  display: block;
 }
 
 nav li {
   display: block;
   text-decoration: none;
 }
+nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
 img {
   max-width: 40%;
   height: auto;
@@ -59,4 +79,33 @@ footer {
   justify-content: end;
   gap: 40px;
   text-decoration: none;
+}
+.about {
+  flex-wrap: wrap;
+}
+.about-text {
+  flex-wrap: wrap;
+}
+
+@media (min-width: 700px) {
+  header,
+  .card-row,
+  footer {
+    flex-direction: row;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  nav a {
+    display: flex;
+    width: auto;
+    align-items: center;
+  }
 }

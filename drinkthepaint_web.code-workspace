@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": ".",
+    },
+    {
+      "path": "../Ovningar",
+    },
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Ovningar",
+  },
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,46 +12,63 @@
       <button class="menu-button" aria-expanded="false">Menu</button>
       <nav>
         <ul>
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-            <a href="gallery.html">Gallery</a>
-          </li>
-          <li>
-            <a href="contact.html">Contact</a>
-          </li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
+
+    <main>
+      <h2>Want to learn how to paint like me?</h2>
+      <p>Let me know and I'll get back to you.</p>
+
+      <form id="signup-form" novalidate>
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </p>
+        <p class="error-message hidden" id="name-error">
+          You got a name, don't you?
+        </p>
+
+        <p>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required />
+        </p>
+        <p class="error-message hidden" id="email-error">
+          Write your email address.
+        </p>
+
+        <p>
+          <label for="date">What day is good for you?</label>
+          <input type="date" id="date" name="date" required />
+        </p>
+        <p class="error-message hidden" id="date-error">Pick a day, please.</p>
+
+        <p>
+          <label for="message">What do you need help with?</label>
+          <textarea id="message" name="message"></textarea>
+        </p>
+
+        <p class="buttons">
+          <button type="submit" class="button button-send">Send it</button>
+        </p>
+      </form>
+
+      <p class="confirmation hidden" id="confirmation" role="status"></p>
+    </main>
+
+    <footer>
+      <a href="https://www.instagram.com/drinkthepaint/"
+        >Check out my Instagram</a
+      >
+      <a
+        href="https://thegoldendemoncompendium.com/artists/19b87a0f-5dad-47cc-aa23-cda5f2f61fc4/"
+        >My Golden Demon wins</a
+      >
+    </footer>
+
     <script src="script.js"></script>
   </body>
-  <h2>Want to learn how to paint like me?</h2>
-  <p>Let me know and I'll get back to you</p>
-  <form>
-    <p>
-      <label for="name">Name</label>
-      <input type="text" id="name" required />
-    </p>
-    <p>
-      <label for="email">Mail</label>
-      <input type="email" id="email" required />
-    </p>
-    <p>
-      <label for="message">What it do?</label>
-      <textarea id="message"></textarea>
-    </p>
-    <p>
-      <button>Send that shit</button>
-    </p>
-  </form>
-  <footer>
-    <a href="https://www.instagram.com/drinkthepaint/"
-      >Check out my Instagram</a
-    >
-    <a
-      href="https://thegoldendemoncompendium.com/artists/19b87a0f-5dad-47cc-aa23-cda5f2f61fc4/"
-      >My Golden Demon wins</a
-    >
-  </footer>
 </html>

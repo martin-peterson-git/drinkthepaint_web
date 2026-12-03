@@ -8,3 +8,55 @@ menuButton.addEventListener("click", function () {
   const isOpen = nav.classList.contains("open");
   menuButton.setAttribute("aria-expanded", isOpen);
 });
+
+// Anmälan: kontrollera fälten innan anmälan skickas
+const form = document.querySelector("#signup-form");
+const nameInput = document.querySelector("#name");
+const emailInput = document.querySelector("#email");
+const dateInput = document.querySelector("#date");
+const nameError = document.querySelector("#name-error");
+const emailError = document.querySelector("#email-error");
+const dateError = document.querySelector("#date-error");
+const confirmation = document.querySelector("#confirmation");
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  let allOk = true;
+
+  // Name: show the error only when the field is empty
+  if (nameInput.value.trim() === "") {
+    nameError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    nameError.classList.add("hidden");
+  }
+
+  // Email: uses the browser's built-in email validation
+  if (emailInput.validity.valid) {
+    emailError.classList.add("hidden");
+  } else {
+    emailError.classList.remove("hidden");
+    allOk = false;
+  }
+
+  // Date: must be filled in
+  if (dateInput.value === "") {
+    dateError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    dateError.classList.add("hidden");
+  }
+
+  if (allOk) {
+    confirmation.textContent =
+      "Thanks " +
+      nameInput.value.trim() +
+      "! I've received your message. I'll get back to you at " +
+      emailInput.value +
+      ".";
+    confirmation.classList.remove("hidden");
+    form.reset();
+  } else {
+    confirmation.classList.add("hidden");
+  }
+});

@@ -30,8 +30,7 @@ header {
   gap: 8px;
   justify-content: space-between;
   align-items: center;
-  padding-left: 12px;
-  padding-right: 12px;
+  padding: 12px;
   color: #fef5ec;
   background-color: #6c464f;
   text-decoration: none;
@@ -40,6 +39,7 @@ header {
 .menu-button {
   padding: 7px 10px;
   font-size: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: #6c464f;
   background-color: #fef5ec;
   border: 7px;
@@ -108,4 +108,26 @@ footer {
     width: auto;
     align-items: center;
   }
+}
+@media (max-width: 700px) {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+.hidden {
+  display: none;
+}
+.error-message {
+  color: #cd4262;
+}
+.button-send {
+  padding: 7px 10px;
+  font-size: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #6c464f;
+  background-color: #fef5ec;
+  border: 1px solid #6c464f;
+  border-radius: 10px;
+  cursor: pointer;
 }

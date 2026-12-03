@@ -75,9 +75,13 @@ img {
 }
 footer {
   display: flex;
-  flex-direction: row;
-  justify-content: end;
+  flex-wrap: wrap;
   gap: 40px;
+  justify-content: end;
+  align-items: center;
+  padding: 12px;
+  color: #fef5ec;
+  background-color: #6c464f;
   text-decoration: none;
 }
 .about {

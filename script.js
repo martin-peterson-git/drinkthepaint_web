@@ -18,6 +18,8 @@ const nameError = document.querySelector("#name-error");
 const emailError = document.querySelector("#email-error");
 const dateError = document.querySelector("#date-error");
 const confirmation = document.querySelector("#confirmation");
+const messageInput = document.querySelector("#message");
+const messageError = document.querySelector("#message-error");
 
 form.addEventListener("submit", function (event) {
   event.preventDefault();
@@ -45,6 +47,14 @@ form.addEventListener("submit", function (event) {
     allOk = false;
   } else {
     dateError.classList.add("hidden");
+  }
+
+  // Meddelande: visa felmeddelandet när det är tomt
+  if (messageInput.value.trim() === "") {
+    messageError.classList.remove("hidden");
+    allOk = false;
+  } else {
+    messageError.classList.add("hidden");
   }
 
   if (allOk) {

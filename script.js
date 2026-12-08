@@ -23,7 +23,7 @@ form.addEventListener("submit", function (event) {
   event.preventDefault();
   let allOk = true;
 
-  // Name: show the error only when the field is empty
+  // Name: visa felmeddelandet när det är tomt
   if (nameInput.value.trim() === "") {
     nameError.classList.remove("hidden");
     allOk = false;
@@ -31,7 +31,7 @@ form.addEventListener("submit", function (event) {
     nameError.classList.add("hidden");
   }
 
-  // Email: uses the browser's built-in email validation
+  // Email: använder webbläsarens email-validering, visa felmeddelandet när det är tomt
   if (emailInput.validity.valid) {
     emailError.classList.add("hidden");
   } else {
@@ -39,7 +39,7 @@ form.addEventListener("submit", function (event) {
     allOk = false;
   }
 
-  // Date: must be filled in
+  // Datum: visa felmeddelandet när det är tomt
   if (dateInput.value === "") {
     dateError.classList.remove("hidden");
     allOk = false;
